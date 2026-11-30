@@ -107,6 +107,7 @@ grep -q 'direnv hook zsh' ~/.zshrc || echo 'eval "$(direnv hook zsh)"' >> ~/.zsh
 
 installWithHomebrewWithCaskOption codex
 installWithHomebrew cloudflared
+installWithHomebrew wrangler
 installWithHomebrew pulumi
 installWithHomebrew devcontainer
 installWithHomebrew stripe/stripe-cli/stripe
